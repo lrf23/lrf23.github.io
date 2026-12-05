@@ -47,7 +47,7 @@ Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Plan
 Tao Huang, `Ruofei Liu`, Xuchen Tang, Xinyin Zhang, Junli Ren, Huayi Wang, Feiyu Jia, Yukai Qi, Kangning Yin, Weishuai Zeng, Lipeng Chen, Xi Li, Ting Wu, Kailin Li, Ruoli Dai, Jingbo Wang, Lei Han, Jiangmiao Pang
 {: .paper-authors}
 
-*arXiv preprint arXiv:2608.20087*, 2026. (Equal contribution)
+*CORL*, 2026. (Equal contribution)
 {: .paper-venue}
 
 [[arXiv]](https://arxiv.org/abs/2608.20087) [[PDF]](https://arxiv.org/pdf/2608.20087) [[Project]](https://humanoidtennis.github.io/AdaPT) [[Code]](https://github.com/noitom-robotics/AdaPT)
